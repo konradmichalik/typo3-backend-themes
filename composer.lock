@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0a8fdca1f91d2d431d464ff0108eb8ed",
+    "content-hash": "50837969caa15e71f3119a98f6e6ddfc",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -6325,20 +6325,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-12-16T10:48:26+00:00"
+            "time": "2024-12-16T10:48:26+00:00",
+            "published-time": "2025-01-12T20:34:08+00:00"
         },
         {
             "name": "helhum/typo3-console",
-            "version": "v9.0.1",
+            "version": "v9.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-Console/TYPO3-Console.git",
-                "reference": "faedb5d61d9e08a8816dcb95673baca9c294b984"
+                "reference": "ba3413467eb13bb076a9028a60c678dffde977dc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-Console/TYPO3-Console/zipball/faedb5d61d9e08a8816dcb95673baca9c294b984",
-                "reference": "faedb5d61d9e08a8816dcb95673baca9c294b984",
+                "url": "https://api.github.com/repos/TYPO3-Console/TYPO3-Console/zipball/ba3413467eb13bb076a9028a60c678dffde977dc",
+                "reference": "ba3413467eb13bb076a9028a60c678dffde977dc",
                 "shasum": ""
             },
             "require": {
@@ -6382,7 +6383,7 @@
                         "serviceProvider": "Helhum\\Typo3Console\\ServiceProvider",
                         "partOfMinimalUsableSystem": true
                     },
-                    "version": "9.0.0",
+                    "version": "9.0.2",
                     "extension-key": "typo3_console",
                     "providesPackages": {
                         "symfony/console": "Resources/Private/ExtensionArtifacts/Libraries/",
@@ -6437,7 +6438,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-07-07T11:03:57+00:00"
+            "time": "2026-11-30T08:44:40+00:00",
+            "published-time": "2026-11-30T08:45:49+00:00"
         },
         {
             "name": "konradmichalik/ttt",
