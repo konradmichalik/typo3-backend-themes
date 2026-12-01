@@ -81,6 +81,7 @@ ddev cgl migration         # Rector
 - Services are `final readonly` with constructor injection. `Configuration/Services.yaml` autowires `Classes/`, only services used by FormEngine or DataHandler hooks are `public`.
 - Strict types and PHP 8.2 syntax throughout.
 - CI runs the CGL workflow through a reusable workflow.
+- `rector/rector` is pinned to `~2.8.3` in `Tests/CGL/composer.json`, because Rector 2.9 removed `Rector\Transform\ValueObject\MethodCallToStaticCall`, which `ssch/typo3-rector` 3.17.0 still uses. Remove the pin once `ssch/typo3-rector` supports Rector 2.9
 
 ## Git workflow
 
