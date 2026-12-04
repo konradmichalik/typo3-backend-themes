@@ -12,6 +12,7 @@ declare(strict_types=1);
  */
 
 use KonradMichalik\PhpCsFixerPreset\Config;
+use KonradMichalik\PhpCsFixerPreset\Package\{Author, CopyrightRange, Type};
 use KonradMichalik\PhpCsFixerPreset\Rules\Header;
 use KonradMichalik\PhpCsFixerPreset\Rules\Set\RuleSet;
 use KonradMichalik\PhpDocBlockHeaderFixer\Generators\DocBlockHeader;
@@ -25,16 +26,22 @@ return Config::create()
         new DocBlockHeaderFixer(),
     ])
     ->withRule(
-        Header::fromComposer($rootPath.'/composer.json'),
+        Header::create(
+            'typo3_backend_themes',
+            Type::TYPO3Extension,
+            Author::create('Konrad Michalik', 'hej@konradmichalik.dev'),
+            CopyrightRange::from(2026),
+        ),
     )
     ->withRule(
         RuleSet::fromArray(
-            DocBlockHeader::fromComposer($rootPath.'/composer.json')->__toArray(),
+            DocBlockHeader::fromComposer()->__toArray(),
         ),
     )
     ->withFinder(
         static fn (Finder $finder) => $finder
             ->in($rootPath)
+            ->exclude(['.ddev'])
             ->notPath(['ext_emconf.php']),
     )
 ;

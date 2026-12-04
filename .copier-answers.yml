@@ -1,0 +1,21 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 0.2.1
+_src_path: https://github.com/konradmichalik/typo3-extension-template.git
+author_email: hej@konradmichalik.dev
+author_name: Konrad Michalik
+category: be
+composer_name: konradmichalik/typo3-backend-themes
+copyright_year: 2026
+description: Configure and select custom backend color themes with primary/secondary
+    colors, dark mode support and live preview.
+extension_key: typo3_backend_themes
+functional_tests: false
+icon_file: Extension.png
+php_min: '8.2'
+php_namespace: KonradMichalik\Typo3BackendThemes
+repository_name: typo3-backend-themes
+ter_publish: true
+title: Backend Themes
+typo3_constraint: ^14.3.12
+typoscript: false
+vendor: konradmichalik
