@@ -38,7 +38,7 @@ Use this extension to subtly establish your project or client branding in the TY
 ### Requirements
 
 * TYPO3 14.3.12+
-* PHP 8.2, 8.3, 8.4, 8.5, or 8.6
+* PHP 8.2, 8.3, 8.4, or 8.5
 
 ### Composer
 
