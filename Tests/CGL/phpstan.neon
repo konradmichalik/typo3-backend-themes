@@ -20,10 +20,6 @@ parameters:
 		- ../../ext_localconf.php
 		- ../../Tests/Unit
 
-	excludePaths:
-		- ../../Tests/Functional/Fixtures/Extensions/*/vendor (?)
-		- ../../Tests/Functional/Fixtures/Extensions/*/ext_emconf.php
-
 	# Members used only by tests count as dead code.
 	shipmonkDeadCode:
 		usageExcluders:
