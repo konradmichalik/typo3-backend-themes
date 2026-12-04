@@ -6,8 +6,7 @@ Guidance for coding agents working in this repository.
 
 `konradmichalik/typo3-backend-themes` is a TYPO3 extension (`typo3_backend_themes`) that lets editors choose custom backend color themes: a primary color, optional sidebar and header overrides, and dark mode overrides. Themes are database records (`tx_typo3backendthemes_theme`, root level) and are applied by injecting CSS custom properties into every backend response. The underlying TYPO3 backend theming system (design tokens) is still evolving.
 
-- PHP: `~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0`
-- TYPO3: `^14.3.5` (`typo3/cms-core`, `typo3/cms-backend`)
+- Supported PHP and TYPO3 versions: `require` in `composer.json` (TYPO3 14 only)
 - Color handling: `konradmichalik/php-color`
 - License: GPL-2.0-or-later
 
@@ -27,7 +26,7 @@ Resources/
 Tests/
   Unit/            Unit tests
   CGL/             Separate composer project for code style, static analysis and rector
-Documentation/     Extension documentation
+docs/images/       Screenshots for the README
 .ddev/             DDEV setup, TYPO3 instance under .Build/14
 ```
 
@@ -52,7 +51,6 @@ ddev composer install
 ddev install 14            # TYPO3 v14 instance in .Build/14
 ddev launch
 ddev 14 typo3 cache:flush
-composer docs              # build the documentation with docker compose
 ```
 
 ## Testing
@@ -65,28 +63,32 @@ ddev composer test -- --filter CssGeneratorTest
 
 - Only a unit suite exists (`phpunit.xml`, `Tests/Unit`). There is no functional or E2E suite.
 - Mock `ConnectionPool` and `QueryBuilder` instead of booting TYPO3.
-- CI runs the tests through a reusable workflow on PHP 8.2 to 8.5 against TYPO3 14.2.
+- CI runs the reusable `tests-typo3` workflow on the PHP and TYPO3 versions in `.github/workflows/tests.yml`, with highest and lowest dependencies. `phpunit.xml` fails on warnings and risky tests, coverage uses pcov.
 
 ## Code style and static analysis
 
 ```bash
-ddev cgl lint              # composer normalize, editorconfig, PHP-CS-Fixer (dry run)
+ddev cgl lint              # composer normalize, editorconfig (whole repository), language files, PHP-CS-Fixer (dry run)
 ddev cgl fix
 ddev cgl sca               # PHPStan
 ddev cgl migration         # Rector
+ddev cgl analyze           # missing and unused Composer dependencies
 ```
 
 - PHP-CS-Fixer with `konradmichalik/php-cs-fixer-preset` (`Tests/CGL/.php-cs-fixer.php`). Run `ddev cgl fix:php` instead of formatting by hand. The file header copyright year is set in `composer.json` under `extra.konradmichalik/php-cs-fixer-preset`.
-- PHPStan level 8 with `konradmichalik/phpstan-typo3-preset` and a baseline (`Tests/CGL/phpstan.neon`).
+- PHPStan level 8 with `konradmichalik/phpstan-typo3-preset` (`Tests/CGL/phpstan.neon`). Exceptions go below the marked line with a comment, the baseline is a last resort
+- Dead code detection runs inside `sca`, usages in tests do not count. Public API that nothing in the repository calls needs `@api`
+- The ttt rule `ttt.directGlobalState` flags direct changes of `$GLOBALS` in tests, set global state through ttt attributes
+- Exception codes lie between `1000000000` and `2147483647` and are unique. Read the time from the injected `Context`, not from `time()`
 - Services are `final readonly` with constructor injection. `Configuration/Services.yaml` autowires `Classes/`, only services used by FormEngine or DataHandler hooks are `public`.
 - Strict types and PHP 8.2 syntax throughout.
 - CI runs the CGL workflow through a reusable workflow.
-- `rector/rector` is pinned to `~2.8.3` in `Tests/CGL/composer.json`, because Rector 2.9 removed `Rector\Transform\ValueObject\MethodCallToStaticCall`, which `ssch/typo3-rector` 3.17.0 still uses. Remove the pin once `ssch/typo3-rector` supports Rector 2.9
+- `rector/rector` is pinned to `~2.8.5` in `Tests/CGL/composer.json` (template default), because Rector 2.9 removed `Rector\Transform\ValueObject\MethodCallToStaticCall`, which `ssch/typo3-rector` 3.17.0 still uses. Remove the pin once `ssch/typo3-rector` supports Rector 2.9
 
 ## Git workflow
 
 - Commit format: `<type>: <description>`
-- The type is mandatory on commits and on PR titles. `.github/workflows/pr-labels.yml` turns it into a label and `.github/release.yml` sorts the generated release notes by it: `feat` and `perf` are Improved, `fix` is Fixed, `docs` is Documentation, `chore(deps)` is Dependencies, the rest is Changed. The scope `security` (`fix(security):`) marks a security fix, a `!` (`feat!:`) a breaking change
+- The type is mandatory on commits and on PR titles. `.github/workflows/pr-labels.yml` turns it into a label and `.github/release.yml` sorts the generated release notes by it: `feat` and `perf` are Improved, `fix` is Fixed, `docs` is Documentation, `chore(deps)` is Dependencies, `refactor`, `test`, `ci`, `build`, `style`, `release` and `chore` are Changed. The scope `security` (`fix(security):`) marks a security fix, a `!` (`feat!:`) a breaking change
 - Types: `feat`, `fix`, `refactor`, `docs`, `test`, `chore`, `perf`, `ci`
 - No co-author trailers
 - One commit per logical change

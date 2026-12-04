@@ -5,16 +5,19 @@
          displayDetailsOnTestsThatTriggerNotices="true"
          displayDetailsOnSkippedTests="true"
          bootstrap="vendor/autoload.php"
+         cacheDirectory=".Build/.phpunit.cache"
          colors="true"
+         failOnRisky="true"
+         failOnWarning="true"
 >
-    <extensions>
-        <bootstrap class="KonradMichalik\Ttt\TttExtension"/>
-    </extensions>
     <php>
         <env name="COLUMNS" value="300" />
     </php>
+    <extensions>
+        <bootstrap class="KonradMichalik\Ttt\TttExtension"/>
+    </extensions>
     <testsuites>
-        <testsuite name="Tests">
+        <testsuite name="Unit">
             <directory>Tests/Unit</directory>
         </testsuite>
     </testsuites>

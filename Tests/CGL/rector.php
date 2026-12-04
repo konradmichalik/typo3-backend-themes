@@ -17,25 +17,25 @@ use Rector\PostRector\Rector\NameImportingPostRector;
 use Rector\Set\ValueObject\LevelSetList;
 use Rector\TypeDeclaration\Rector\ClassMethod\AddVoidReturnTypeWhereNoReturnRector;
 use Rector\ValueObject\PhpVersion;
-use Ssch\TYPO3Rector\CodeQuality\General\{ConvertImplicitVariablesToExplicitGlobalsRector, ExtEmConfRector};
+use Ssch\TYPO3Rector\CodeQuality\General\{ExtEmConfRector, GeneralUtilityMakeInstanceToConstructorPropertyRector};
 use Ssch\TYPO3Rector\Configuration\Typo3Option;
 use Ssch\TYPO3Rector\Set\{Typo3LevelSetList, Typo3SetList};
 
 $rootPath = dirname(__DIR__, 2);
 
 return RectorConfig::configure()
-    ->withPaths([
+    ->withPaths(array_filter([
         $rootPath.'/Classes',
         $rootPath.'/Configuration',
         $rootPath.'/ext_emconf.php',
-        $rootPath.'/ext_localconf.php',
+        is_file($rootPath.'/ext_localconf.php') ? $rootPath.'/ext_localconf.php' : null,
         $rootPath.'/Tests/Unit',
-    ])
+    ]))
     ->withPhpVersion(PhpVersion::PHP_82)
     ->withSets([
         Typo3SetList::CODE_QUALITY,
         Typo3SetList::GENERAL,
-        Typo3LevelSetList::UP_TO_TYPO3_13,
+        Typo3LevelSetList::UP_TO_TYPO3_14,
         LevelSetList::UP_TO_PHP_82,
     ])
     ->withPHPStanConfigs([
@@ -43,19 +43,20 @@ return RectorConfig::configure()
     ])
     ->withRules([
         AddVoidReturnTypeWhereNoReturnRector::class,
-        ConvertImplicitVariablesToExplicitGlobalsRector::class,
     ])
     ->withConfiguredRule(ExtEmConfRector::class, [
-        ExtEmConfRector::PHP_VERSION_CONSTRAINT => '8.2.0-8.5.99',
-        ExtEmConfRector::TYPO3_VERSION_CONSTRAINT => '14.0.0-14.99.99',
+        ExtEmConfRector::PHP_VERSION_CONSTRAINT => '8.2.0-8.6.99',
+        ExtEmConfRector::TYPO3_VERSION_CONSTRAINT => '14.3.12-14.99.99',
         ExtEmConfRector::ADDITIONAL_VALUES_TO_BE_REMOVED => [],
     ])
     ->withSkip([
-        $rootPath.'/**/Configuration/ExtensionBuilder/*',
         NameImportingPostRector::class => [
             'ext_localconf.php',
             'ext_tables.php',
-            'ClassAliasMap.php',
+        ],
+        // PHPUnit instantiates test cases itself, constructor injection does not reach them.
+        GeneralUtilityMakeInstanceToConstructorPropertyRector::class => [
+            $rootPath.'/Tests',
         ],
         NullToStrictStringFuncCallArgRector::class,
     ])
