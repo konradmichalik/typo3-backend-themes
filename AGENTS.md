@@ -75,7 +75,7 @@ ddev cgl migration         # Rector
 ddev cgl analyze           # missing and unused Composer dependencies
 ```
 
-- PHP-CS-Fixer with `konradmichalik/php-cs-fixer-preset` (`Tests/CGL/.php-cs-fixer.php`). Run `ddev cgl fix:php` instead of formatting by hand. The file header copyright year is set in `composer.json` under `extra.konradmichalik/php-cs-fixer-preset`.
+- PHP-CS-Fixer with `konradmichalik/php-cs-fixer-preset` (`Tests/CGL/.php-cs-fixer.php`). Run `ddev cgl fix:php` instead of formatting by hand. The file header copyright year comes from the Copier answer `copyright_year`, rendered into `Tests/CGL/.php-cs-fixer.php`.
 - PHPStan level 8 with `konradmichalik/phpstan-typo3-preset` (`Tests/CGL/phpstan.neon`). Exceptions go below the marked line with a comment, the baseline is a last resort
 - Dead code detection runs inside `sca`, usages in tests do not count. Public API that nothing in the repository calls needs `@api`
 - The ttt rule `ttt.directGlobalState` flags direct changes of `$GLOBALS` in tests, set global state through ttt attributes
@@ -83,7 +83,8 @@ ddev cgl analyze           # missing and unused Composer dependencies
 - Services are `final readonly` with constructor injection. `Configuration/Services.yaml` autowires `Classes/`, only services used by FormEngine or DataHandler hooks are `public`.
 - Strict types and PHP 8.2 syntax throughout.
 - CI runs the CGL workflow through a reusable workflow.
-- `rector/rector` is pinned to `~2.8.5` in `Tests/CGL/composer.json` (template default), because Rector 2.9 removed `Rector\Transform\ValueObject\MethodCallToStaticCall`, which `ssch/typo3-rector` 3.17.0 still uses. Remove the pin once `ssch/typo3-rector` supports Rector 2.9
+- `rector/rector` is capped at `~2.8.5` and `phpstan/phpstan` at `~2.3.7` in `Tests/CGL/composer.json`, both template defaults (see the template's CONVENTIONS.md)
+- PHP 8.6 is not released: `konradmichalik/php-color` supports PHP up to 8.5, so `ext_emconf.php`, the README and the CI matrix stop at 8.5
 
 ## Git workflow
 
