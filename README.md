@@ -26,7 +26,7 @@ Use this extension to subtly establish your project or client branding in the TY
 - Dark mode support with optional overrides
 - WCAG contrast warning in the preview to avoid unreadable color combinations
 - User Settings integration alongside TYPO3 default themes
-- Live theme switching — the backend re-colors instantly after a theme change, no full page reload
+- Live theme switching: the backend re-colors instantly after a theme change, no full page reload
 - Admin-defined default theme recommendation
 - Curated starter themes shipped out of the box
 
@@ -37,8 +37,8 @@ Use this extension to subtly establish your project or client branding in the TY
 
 ### Requirements
 
-* TYPO3 14.3.12+
-* PHP 8.2, 8.3, 8.4, or 8.5
+- TYPO3 14.3.12+
+- PHP 8.2, 8.3, 8.4, or 8.5
 
 ### Composer
 
@@ -55,15 +55,15 @@ composer require konradmichalik/typo3-backend-themes
 
 Download the zip file from [TYPO3 extension repository (TER)](https://extensions.typo3.org/extension/typo3_backend_themes).
 
-### Demo Themes
+## 🚀 Quick start
 
-The extension ships with a set of curated starter themes. To import them, run the extension setup after installation:
+Import the curated starter themes with the extension setup:
 
 ```bash
 vendor/bin/typo3 extension:setup
 ```
 
-**Corporate Blue**, **Nature Green**, **Warm Sunset**, **Ocean Teal**, **Royal Purple**, **Slate Neutral**, **Amber Gold**, **Ruby Red**, **Indigo Midnight** — each with subtly distinct header and sidebar shades plus dark mode overrides.
+The theme dropdown under **User Settings → Appearance → Theme** then offers **Corporate Blue**, **Nature Green**, **Warm Sunset**, **Ocean Teal**, **Royal Purple**, **Slate Neutral**, **Amber Gold**, **Ruby Red** and **Indigo Midnight**, each with subtly distinct header and sidebar shades plus dark mode overrides.
 
 > [!TIP]
 > The starter themes are meant as a starting point. Feel free to adjust them to your needs or delete them entirely.
@@ -73,9 +73,9 @@ vendor/bin/typo3 extension:setup
 ### Creating Themes
 
 1. Open the **List** module at **root level** (pid=0)
-2. Create a new **Backend Theme** record
-3. Set a **title** and choose a **primary color**
-4. Save — the live preview shows light and dark mode side by side
+1. Create a new **Backend Theme** record
+1. Set a **title** and choose a **primary color**
+1. Save. The live preview shows light and dark mode side by side
 
 ![Theme record with live preview](docs/images/theme-record-preview.jpg)
 
@@ -86,9 +86,9 @@ vendor/bin/typo3 extension:setup
 
 Under **Admin Tools → Settings → Extension Configuration → typo3_backend_themes**:
 
-| Setting | Description |
-|---------|-------------|
-| Hide default TYPO3 themes | Removes Fresh, Modern and Classic from the theme dropdown. Only custom themes remain selectable. |
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `hideDefaultThemes` (Hide default TYPO3 themes) | boolean | `0` | Removes Fresh, Modern and Classic from the theme dropdown. Only custom themes remain selectable. |
 
 ### User Settings
 
@@ -99,7 +99,7 @@ Users select their theme under **User Settings → Appearance → Theme**:
 Standard TYPO3 themes continue to work as before, unless the extension setting "Hide default TYPO3 themes" is enabled. Custom themes apply color overrides via CSS custom properties.
 
 > [!NOTE]
-> Switching your theme in User Settings applies instantly — the backend re-colors without a full page reload. Only after editing the colors of a theme **record** a reload is needed to see the change reflected in the backend chrome.
+> Switching your theme in User Settings applies instantly: the backend re-colors without a full page reload. Only after editing the colors of a theme **record** a reload is needed to see the change reflected in the backend chrome.
 
 ## 🧑‍💻 Contributing
 
@@ -107,5 +107,4 @@ Please have a look at [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## ⭐ License
 
-This project is licensed
-under [GNU General Public License 2.0 (or later)](LICENSE.md).
+This project is licensed under [GNU General Public License 2.0 (or later)](LICENSE.md).

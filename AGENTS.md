@@ -12,7 +12,7 @@ Guidance for coding agents working in this repository.
 
 ## Structure
 
-```
+```text
 Classes/
   Backend/Form/    ThemePreviewElement (FormEngine node), ThemeItemsProcFunc (theme dropdown)
   Controller/      CssController (AJAX route returning generated CSS)
@@ -31,12 +31,14 @@ docs/images/       Screenshots for the README
 ```
 
 How the pieces fit:
+
 - `ThemeService::resolveUserTheme()` is the only mapping from `$BE_USER->uc['theme']` to a theme record. Custom themes are stored as `custom_<uid>`, anything else is a stock TYPO3 theme and the extension does nothing.
 - `ThemeCssInjectionMiddleware` (after authentication, before output compression) asks `CssGenerator` for a CSS block and adds it inline through `PageRenderer::addCssInlineBlock`.
 - `CssGenerator` validates colors via `Color::fromHex()`, overrides TYPO3 design tokens and derives dark mode and accent colors with `light-dark()` and relative `hsl(from ...)`. Change these derivation rules with care.
 - `theme-live.js` fetches fresh CSS from the `backend_themes_css` AJAX route to re-style the shell after a theme change without a full reload.
 
 Where to add things:
+
 - New theme field: TCA in `Configuration/TCA`, `ext_tables.sql`, `CssGenerator`, and a test in `Tests/Unit/Service/CssGeneratorTest.php`.
 - New CSS variable: `CssGenerator::generate()` only. The extension injects CSS inline on purpose, do not add CSS files.
 - New backend behavior tied to themes: a middleware in `Classes/Middleware` plus an entry in `Configuration/RequestMiddlewares.php`.
@@ -64,6 +66,7 @@ ddev composer test -- --filter CssGeneratorTest
 - Only a unit suite exists (`phpunit.xml`, `Tests/Unit`). There is no functional or E2E suite.
 - Mock `ConnectionPool` and `QueryBuilder` instead of booting TYPO3.
 - CI runs the reusable `tests-typo3` workflow on the PHP and TYPO3 versions in `.github/workflows/tests.yml`, with highest and lowest dependencies. `phpunit.xml` fails on warnings and risky tests, coverage uses pcov.
+- `docs-check.yml` runs the shared repo-docs check (check-docs and markdownlint) on pull requests and pushes to `main`.
 
 ## Code style and static analysis
 
