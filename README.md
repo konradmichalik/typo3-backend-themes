@@ -57,7 +57,7 @@ Download the zip file from [TYPO3 extension repository (TER)](https://extensions
 
 ## 🚀 Quick start
 
-Import the curated starter themes with the extension setup:
+Import the curated starter themes with the extension setup (Composer mode; in classic mode, activating the extension imports them):
 
 ```bash
 vendor/bin/typo3 extension:setup

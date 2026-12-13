@@ -66,7 +66,7 @@ ddev composer test -- --filter CssGeneratorTest
 - Only a unit suite exists (`phpunit.xml`, `Tests/Unit`). There is no functional or E2E suite.
 - Mock `ConnectionPool` and `QueryBuilder` instead of booting TYPO3.
 - CI runs the reusable `tests-typo3` workflow on the PHP and TYPO3 versions in `.github/workflows/tests.yml`, with highest and lowest dependencies. `phpunit.xml` fails on warnings and risky tests, coverage uses pcov.
-- `docs-check.yml` runs the shared repo-docs check (check-docs and markdownlint) on pull requests and pushes to `main`.
+- `.github/workflows/docs-check.yml` runs the shared repo-docs check (check-docs and markdownlint) on pull requests and pushes to `main`.
 
 ## Code style and static analysis
 
