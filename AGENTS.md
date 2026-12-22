@@ -86,7 +86,7 @@ ddev cgl analyze           # missing and unused Composer dependencies
 - Services are `final readonly` with constructor injection. `Configuration/Services.yaml` autowires `Classes/`, only services used by FormEngine or DataHandler hooks are `public`.
 - Strict types and PHP 8.2 syntax throughout.
 - CI runs the CGL workflow through a reusable workflow.
-- `rector/rector` is capped at `~2.8.5` and `phpstan/phpstan` at `~2.3.7` in `Tests/CGL/composer.json`, both template defaults (see the template's CONVENTIONS.md)
+- `rector/rector` and `phpstan/phpstan` move together in `Tests/CGL/composer.json`, because Rector releases require a matching PHPStan version (see the template's CONVENTIONS.md)
 - PHP 8.6 is not released: `konradmichalik/php-color` supports PHP up to 8.5, so `ext_emconf.php`, the README and the CI matrix stop at 8.5
 
 ## Git workflow
