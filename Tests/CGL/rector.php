@@ -62,7 +62,6 @@ return RectorConfig::configure()
             $rootPath.'/Tests',
         ],
         NullToStrictStringFuncCallArgRector::class,
-        Christmas2026::class,
     ])
     ->withTypeCoverageLevel(0)
     ->withDeadCodeLevel(0)
