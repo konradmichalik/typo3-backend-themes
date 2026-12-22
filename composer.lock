@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c3272474502e30a9bf655d0b6b74db9a",
+    "content-hash": "d026999db0db88e78eb22e09d194e244",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -1282,16 +1282,16 @@
         },
         {
             "name": "masterminds/html5",
-            "version": "2.12.0",
+            "version": "2.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Masterminds/html5-php.git",
-                "reference": "15e16663bd6f512352209d0e3a789c0a691c0d9b"
+                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/15e16663bd6f512352209d0e3a789c0a691c0d9b",
-                "reference": "15e16663bd6f512352209d0e3a789c0a691c0d9b",
+                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/a0d4fa584963d60c6abef6606e1f11ad91df07fd",
+                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd",
                 "shasum": ""
             },
             "require": {
@@ -1344,10 +1344,10 @@
             ],
             "support": {
                 "issues": "https://github.com/Masterminds/html5-php/issues",
-                "source": "https://github.com/Masterminds/html5-php/tree/2.12.0"
+                "source": "https://github.com/Masterminds/html5-php/tree/2.13.0"
             },
-            "time": "2026-10-25T08:57:58+00:00",
-            "published-time": "2026-10-25T08:58:48+00:00"
+            "time": "2026-12-08T21:56:46+00:00",
+            "published-time": "2026-12-08T21:57:45+00:00"
         },
         {
             "name": "psr/cache",
@@ -5280,23 +5280,23 @@
         },
         {
             "name": "typo3/cms-backend",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/backend.git",
-                "reference": "b47a8a22d27fd2f66b5977f6c7e2a3a164e09d57"
+                "reference": "82b456fcb466b068794925c3873bf16f401cc104"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/backend/zipball/b47a8a22d27fd2f66b5977f6c7e2a3a164e09d57",
-                "reference": "b47a8a22d27fd2f66b5977f6c7e2a3a164e09d57",
+                "url": "https://api.github.com/repos/TYPO3-CMS/backend/zipball/82b456fcb466b068794925c3873bf16f401cc104",
+                "reference": "82b456fcb466b068794925c3873bf16f401cc104",
                 "shasum": ""
             },
             "require": {
                 "ext-intl": "*",
                 "ext-libxml": "*",
                 "psr/event-dispatcher": "^1.0",
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -5369,8 +5369,8 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:57:20+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:28:54+00:00"
         },
         {
             "name": "typo3/cms-cli",
@@ -5481,16 +5481,16 @@
         },
         {
             "name": "typo3/cms-core",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/core.git",
-                "reference": "bff5dbbaf70a53de140bfc504c2af11783e453bf"
+                "reference": "444b98d4e9cdc1c4cfa02c094065f4b730e46cdb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/core/zipball/bff5dbbaf70a53de140bfc504c2af11783e453bf",
-                "reference": "bff5dbbaf70a53de140bfc504c2af11783e453bf",
+                "url": "https://api.github.com/repos/TYPO3-CMS/core/zipball/444b98d4e9cdc1c4cfa02c094065f4b730e46cdb",
+                "reference": "444b98d4e9cdc1c4cfa02c094065f4b730e46cdb",
                 "shasum": ""
             },
             "require": {
@@ -5515,11 +5515,11 @@
                 "ext-tokenizer": "*",
                 "ext-xml": "*",
                 "firebase/php-jwt": "^6.10.2 || ^7.0.5",
-                "guzzlehttp/guzzle": "^7.16.0 || ^8.3.0",
+                "guzzlehttp/guzzle": "^7.16.5 || ^8.5.5",
                 "guzzlehttp/promises": "^2.6.0 || ^3.1.0",
                 "guzzlehttp/psr7": "^2.13.1 || ^3.1.0",
                 "lolli42/finediff": "^1.1.2",
-                "masterminds/html5": "^2.11.0",
+                "masterminds/html5": "^2.13.0",
                 "php": "^8.2",
                 "psr/clock": "^1.0",
                 "psr/container": "^2.0",
@@ -5535,11 +5535,11 @@
                 "symfony/dependency-injection": "^7.4.17",
                 "symfony/doctrine-messenger": "^7.4.6",
                 "symfony/event-dispatcher-contracts": "^3.6.0",
-                "symfony/expression-language": "^7.4.21",
+                "symfony/expression-language": "^7.4.24",
                 "symfony/filesystem": "^7.4.23",
                 "symfony/finder": "^7.4.8",
-                "symfony/http-foundation": "^7.4.23",
-                "symfony/mailer": "^7.4.12",
+                "symfony/http-foundation": "^7.4.24",
+                "symfony/mailer": "^7.4.24",
                 "symfony/messenger": "^7.4.8",
                 "symfony/mime": "^7.4.22",
                 "symfony/options-resolver": "^7.4.8",
@@ -5548,7 +5548,7 @@
                 "symfony/polyfill-php85": "^1.38",
                 "symfony/process": "^7.4.8",
                 "symfony/rate-limiter": "^7.4.8",
-                "symfony/routing": "^7.4.23",
+                "symfony/routing": "^7.4.24",
                 "symfony/translation": "^7.4.8",
                 "symfony/uid": "^7.4.8",
                 "symfony/validator": "^7.4.23",
@@ -5641,8 +5641,8 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:57:39+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:29:17+00:00"
         },
         {
             "name": "typo3/html-sanitizer",
@@ -9169,20 +9169,20 @@
         },
         {
             "name": "typo3/cms-belog",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/belog.git",
-                "reference": "bec09b139ae0dfbe6b046c8df7e2dc8ae39bd64d"
+                "reference": "6a5ebdc45bb88e50c51bcf6a6511e39b01f90ff2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/belog/zipball/bec09b139ae0dfbe6b046c8df7e2dc8ae39bd64d",
-                "reference": "bec09b139ae0dfbe6b046c8df7e2dc8ae39bd64d",
+                "url": "https://api.github.com/repos/TYPO3-CMS/belog/zipball/6a5ebdc45bb88e50c51bcf6a6511e39b01f90ff2",
+                "reference": "6a5ebdc45bb88e50c51bcf6a6511e39b01f90ff2",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -9232,25 +9232,25 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:57:26+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:29:01+00:00"
         },
         {
             "name": "typo3/cms-beuser",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/beuser.git",
-                "reference": "fdff255c8c4c1fbb38cc2af1ac323d3457b8e2d1"
+                "reference": "2ac9e27e7ec7ca8247228a64a1cb2464ea1d7b2e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/beuser/zipball/fdff255c8c4c1fbb38cc2af1ac323d3457b8e2d1",
-                "reference": "fdff255c8c4c1fbb38cc2af1ac323d3457b8e2d1",
+                "url": "https://api.github.com/repos/TYPO3-CMS/beuser/zipball/2ac9e27e7ec7ca8247228a64a1cb2464ea1d7b2e",
+                "reference": "2ac9e27e7ec7ca8247228a64a1cb2464ea1d7b2e",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -9300,29 +9300,29 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:57:33+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:29:09+00:00"
         },
         {
             "name": "typo3/cms-dashboard",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/dashboard.git",
-                "reference": "80e95aed5fff4e948c9323cb52cb2a1f16325e2d"
+                "reference": "8c28b29ee47997f897b324ea9e1ffb43ce7b1f67"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/dashboard/zipball/80e95aed5fff4e948c9323cb52cb2a1f16325e2d",
-                "reference": "80e95aed5fff4e948c9323cb52cb2a1f16325e2d",
+                "url": "https://api.github.com/repos/TYPO3-CMS/dashboard/zipball/8c28b29ee47997f897b324ea9e1ffb43ce7b1f67",
+                "reference": "8c28b29ee47997f897b324ea9e1ffb43ce7b1f67",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-backend": "14.3.12",
-                "typo3/cms-core": "14.3.12",
-                "typo3/cms-extbase": "14.3.12",
-                "typo3/cms-fluid": "14.3.12",
-                "typo3/cms-frontend": "14.3.12"
+                "typo3/cms-backend": "14.3.14",
+                "typo3/cms-core": "14.3.14",
+                "typo3/cms-extbase": "14.3.14",
+                "typo3/cms-fluid": "14.3.14",
+                "typo3/cms-frontend": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -9373,21 +9373,21 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:57:45+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:29:24+00:00"
         },
         {
             "name": "typo3/cms-extbase",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/extbase.git",
-                "reference": "2c515d9cccee8d47e2573d4356f12c4b297a4ae7"
+                "reference": "68c90025cacfa6ffd5117a56db0f2bca3859c00d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/extbase/zipball/2c515d9cccee8d47e2573d4356f12c4b297a4ae7",
-                "reference": "2c515d9cccee8d47e2573d4356f12c4b297a4ae7",
+                "url": "https://api.github.com/repos/TYPO3-CMS/extbase/zipball/68c90025cacfa6ffd5117a56db0f2bca3859c00d",
+                "reference": "68c90025cacfa6ffd5117a56db0f2bca3859c00d",
                 "shasum": ""
             },
             "require": {
@@ -9399,7 +9399,7 @@
                 "symfony/property-access": "^7.4.8",
                 "symfony/property-info": "^7.4.23",
                 "symfony/validator": "^7.4.23",
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -9460,25 +9460,25 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:57:52+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:29:31+00:00"
         },
         {
             "name": "typo3/cms-felogin",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/felogin.git",
-                "reference": "f9de12bc3d46392b46fecfaff62f3190c4a38226"
+                "reference": "eb358629ad093a8b82e4b7b45b4acd6456d14c1f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/felogin/zipball/f9de12bc3d46392b46fecfaff62f3190c4a38226",
-                "reference": "f9de12bc3d46392b46fecfaff62f3190c4a38226",
+                "url": "https://api.github.com/repos/TYPO3-CMS/felogin/zipball/eb358629ad093a8b82e4b7b45b4acd6456d14c1f",
+                "reference": "eb358629ad093a8b82e4b7b45b4acd6456d14c1f",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -9528,25 +9528,25 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:58:03+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:29:48+00:00"
         },
         {
             "name": "typo3/cms-filelist",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/filelist.git",
-                "reference": "74c472e5eac13cf2ea57ca1cfb2ff8021171ff98"
+                "reference": "8ac57c3974075f01f76dbae1a40f2009e2a988bf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/filelist/zipball/74c472e5eac13cf2ea57ca1cfb2ff8021171ff98",
-                "reference": "74c472e5eac13cf2ea57ca1cfb2ff8021171ff98",
+                "url": "https://api.github.com/repos/TYPO3-CMS/filelist/zipball/8ac57c3974075f01f76dbae1a40f2009e2a988bf",
+                "reference": "8ac57c3974075f01f76dbae1a40f2009e2a988bf",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -9598,28 +9598,28 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:58:10+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:29:56+00:00"
         },
         {
             "name": "typo3/cms-fluid",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/fluid.git",
-                "reference": "dda29426d501d11405b8857ada696f8167abc82d"
+                "reference": "8ef12a4bf17711097ca8c3a215b3dfa026f4adc1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/fluid/zipball/dda29426d501d11405b8857ada696f8167abc82d",
-                "reference": "dda29426d501d11405b8857ada696f8167abc82d",
+                "url": "https://api.github.com/repos/TYPO3-CMS/fluid/zipball/8ef12a4bf17711097ca8c3a215b3dfa026f4adc1",
+                "reference": "8ef12a4bf17711097ca8c3a215b3dfa026f4adc1",
                 "shasum": ""
             },
             "require": {
                 "symfony/dependency-injection": "^7.4.17",
                 "symfony/finder": "^7.4.8",
-                "typo3/cms-core": "14.3.12",
-                "typo3/cms-extbase": "14.3.12",
+                "typo3/cms-core": "14.3.14",
+                "typo3/cms-extbase": "14.3.14",
                 "typo3fluid/fluid": "^5.3.2"
             },
             "conflict": {
@@ -9673,27 +9673,27 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:58:21+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:30:13+00:00"
         },
         {
             "name": "typo3/cms-fluid-styled-content",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/fluid_styled_content.git",
-                "reference": "50a6759b18472ba3cdeb959559432292ae8d8d98"
+                "reference": "ada428cdf2e92e88a8e9b28341b1b71b9cd6c1f9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/fluid_styled_content/zipball/50a6759b18472ba3cdeb959559432292ae8d8d98",
-                "reference": "50a6759b18472ba3cdeb959559432292ae8d8d98",
+                "url": "https://api.github.com/repos/TYPO3-CMS/fluid_styled_content/zipball/ada428cdf2e92e88a8e9b28341b1b71b9cd6c1f9",
+                "reference": "ada428cdf2e92e88a8e9b28341b1b71b9cd6c1f9",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12",
-                "typo3/cms-fluid": "14.3.12",
-                "typo3/cms-frontend": "14.3.12"
+                "typo3/cms-core": "14.3.14",
+                "typo3/cms-fluid": "14.3.14",
+                "typo3/cms-frontend": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -9743,28 +9743,28 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:58:27+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:30:21+00:00"
         },
         {
             "name": "typo3/cms-form",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/form.git",
-                "reference": "d4190f8c3bbe606e3ad8c661a1c465cdf7d963ff"
+                "reference": "dbca20cd71543f99345ef2388b56ca1314ab78b0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/form/zipball/d4190f8c3bbe606e3ad8c661a1c465cdf7d963ff",
-                "reference": "d4190f8c3bbe606e3ad8c661a1c465cdf7d963ff",
+                "url": "https://api.github.com/repos/TYPO3-CMS/form/zipball/dbca20cd71543f99345ef2388b56ca1314ab78b0",
+                "reference": "dbca20cd71543f99345ef2388b56ca1314ab78b0",
                 "shasum": ""
             },
             "require": {
                 "psr/http-message": "^1.1 || ^2.0",
-                "symfony/expression-language": "^7.4.21",
-                "typo3/cms-core": "14.3.12",
-                "typo3/cms-frontend": "14.3.12"
+                "symfony/expression-language": "^7.4.24",
+                "typo3/cms-core": "14.3.14",
+                "typo3/cms-frontend": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -9819,26 +9819,26 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:58:32+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:30:31+00:00"
         },
         {
             "name": "typo3/cms-frontend",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/frontend.git",
-                "reference": "a82a1bab58c95675e1b06ee6eb18f1f48679f1d9"
+                "reference": "3ca91a73937c6de8f0ad380a7610b1363466a153"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/frontend/zipball/a82a1bab58c95675e1b06ee6eb18f1f48679f1d9",
-                "reference": "a82a1bab58c95675e1b06ee6eb18f1f48679f1d9",
+                "url": "https://api.github.com/repos/TYPO3-CMS/frontend/zipball/3ca91a73937c6de8f0ad380a7610b1363466a153",
+                "reference": "3ca91a73937c6de8f0ad380a7610b1363466a153",
                 "shasum": ""
             },
             "require": {
                 "ext-libxml": "*",
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -9898,25 +9898,25 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:58:39+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:30:38+00:00"
         },
         {
             "name": "typo3/cms-impexp",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/impexp.git",
-                "reference": "dc4f0ad3c03dea336741dd922d7b7d808a22c77b"
+                "reference": "e696e3aae3e19815a3a7976eb7074a16528996f5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/impexp/zipball/dc4f0ad3c03dea336741dd922d7b7d808a22c77b",
-                "reference": "dc4f0ad3c03dea336741dd922d7b7d808a22c77b",
+                "url": "https://api.github.com/repos/TYPO3-CMS/impexp/zipball/e696e3aae3e19815a3a7976eb7074a16528996f5",
+                "reference": "e696e3aae3e19815a3a7976eb7074a16528996f5",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -9966,25 +9966,25 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:58:45+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:30:48+00:00"
         },
         {
             "name": "typo3/cms-info",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/info.git",
-                "reference": "8a71ec88e313f5cabf5a5a1b631593b5176b591d"
+                "reference": "40d78184e8ee1f34666687989838c1a4889e98da"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/info/zipball/8a71ec88e313f5cabf5a5a1b631593b5176b591d",
-                "reference": "8a71ec88e313f5cabf5a5a1b631593b5176b591d",
+                "url": "https://api.github.com/repos/TYPO3-CMS/info/zipball/40d78184e8ee1f34666687989838c1a4889e98da",
+                "reference": "40d78184e8ee1f34666687989838c1a4889e98da",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -10037,21 +10037,21 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:58:57+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:31:03+00:00"
         },
         {
             "name": "typo3/cms-install",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/install.git",
-                "reference": "628560c482ae19c474486f8b4ae4753affa3d451"
+                "reference": "686926398055654fda0c6d9c5225443f67e1295e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/install/zipball/628560c482ae19c474486f8b4ae4753affa3d451",
-                "reference": "628560c482ae19c474486f8b4ae4753affa3d451",
+                "url": "https://api.github.com/repos/TYPO3-CMS/install/zipball/686926398055654fda0c6d9c5225443f67e1295e",
+                "reference": "686926398055654fda0c6d9c5225443f67e1295e",
                 "shasum": ""
             },
             "require": {
@@ -10059,10 +10059,10 @@
                 "guzzlehttp/promises": "^2.6.0 || ^3.1.0",
                 "nikic/php-parser": "^5.4.0",
                 "symfony/finder": "^7.4.8",
-                "symfony/http-foundation": "^7.4.23",
-                "typo3/cms-core": "14.3.12",
-                "typo3/cms-extbase": "14.3.12",
-                "typo3/cms-fluid": "14.3.12"
+                "symfony/http-foundation": "^7.4.24",
+                "typo3/cms-core": "14.3.14",
+                "typo3/cms-extbase": "14.3.14",
+                "typo3/cms-fluid": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -10115,25 +10115,25 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:59:03+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:31:12+00:00"
         },
         {
             "name": "typo3/cms-lowlevel",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/lowlevel.git",
-                "reference": "1f236bfb2fe5f76b15ef4158d650ea5955d2736b"
+                "reference": "9f5454c722ea3ef983d438d593f7282e62773d2e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/lowlevel/zipball/1f236bfb2fe5f76b15ef4158d650ea5955d2736b",
-                "reference": "1f236bfb2fe5f76b15ef4158d650ea5955d2736b",
+                "url": "https://api.github.com/repos/TYPO3-CMS/lowlevel/zipball/9f5454c722ea3ef983d438d593f7282e62773d2e",
+                "reference": "9f5454c722ea3ef983d438d593f7282e62773d2e",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -10183,25 +10183,25 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:59:15+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:31:26+00:00"
         },
         {
             "name": "typo3/cms-reactions",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/reactions.git",
-                "reference": "35a1f1b631f72cad70c313fffb89661c6e2ad70f"
+                "reference": "d89eedd56c70b367d37581da26823c17512982d4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/reactions/zipball/35a1f1b631f72cad70c313fffb89661c6e2ad70f",
-                "reference": "35a1f1b631f72cad70c313fffb89661c6e2ad70f",
+                "url": "https://api.github.com/repos/TYPO3-CMS/reactions/zipball/d89eedd56c70b367d37581da26823c17512982d4",
+                "reference": "d89eedd56c70b367d37581da26823c17512982d4",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -10251,25 +10251,25 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:59:26+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:31:42+00:00"
         },
         {
             "name": "typo3/cms-recycler",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/recycler.git",
-                "reference": "ab62de47942b5dfb6c9a72a35a906def67c4ebf1"
+                "reference": "795659dbd169c7a3c3985e23f424e049d4d7fe8b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/recycler/zipball/ab62de47942b5dfb6c9a72a35a906def67c4ebf1",
-                "reference": "ab62de47942b5dfb6c9a72a35a906def67c4ebf1",
+                "url": "https://api.github.com/repos/TYPO3-CMS/recycler/zipball/795659dbd169c7a3c3985e23f424e049d4d7fe8b",
+                "reference": "795659dbd169c7a3c3985e23f424e049d4d7fe8b",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -10322,25 +10322,25 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:59:33+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:31:52+00:00"
         },
         {
             "name": "typo3/cms-rte-ckeditor",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/rte_ckeditor.git",
-                "reference": "db50c75a0dcc28315de1cdd8786051b68b79a3c5"
+                "reference": "bafb514921129e742660771cc08bf51f237fd8c5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/rte_ckeditor/zipball/db50c75a0dcc28315de1cdd8786051b68b79a3c5",
-                "reference": "db50c75a0dcc28315de1cdd8786051b68b79a3c5",
+                "url": "https://api.github.com/repos/TYPO3-CMS/rte_ckeditor/zipball/bafb514921129e742660771cc08bf51f237fd8c5",
+                "reference": "bafb514921129e742660771cc08bf51f237fd8c5",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -10390,27 +10390,27 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T10:59:51+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:32:16+00:00"
         },
         {
             "name": "typo3/cms-seo",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/seo.git",
-                "reference": "0f3add3b27d4670033cefd18c2675065d6e36d0f"
+                "reference": "ea9caa0bbb2f976e826c78aba19060a95a56284c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/seo/zipball/0f3add3b27d4670033cefd18c2675065d6e36d0f",
-                "reference": "0f3add3b27d4670033cefd18c2675065d6e36d0f",
+                "url": "https://api.github.com/repos/TYPO3-CMS/seo/zipball/ea9caa0bbb2f976e826c78aba19060a95a56284c",
+                "reference": "ea9caa0bbb2f976e826c78aba19060a95a56284c",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12",
-                "typo3/cms-extbase": "14.3.12",
-                "typo3/cms-frontend": "14.3.12"
+                "typo3/cms-core": "14.3.14",
+                "typo3/cms-extbase": "14.3.14",
+                "typo3/cms-frontend": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -10463,25 +10463,25 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T11:00:02+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:32:32+00:00"
         },
         {
             "name": "typo3/cms-sys-note",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/sys_note.git",
-                "reference": "158efe20fcfbc7a9e767c4cdd149dbd253e45153"
+                "reference": "e7289dd26102dab7bb89753e44f747a44364f6d8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/sys_note/zipball/158efe20fcfbc7a9e767c4cdd149dbd253e45153",
-                "reference": "158efe20fcfbc7a9e767c4cdd149dbd253e45153",
+                "url": "https://api.github.com/repos/TYPO3-CMS/sys_note/zipball/e7289dd26102dab7bb89753e44f747a44364f6d8",
+                "reference": "e7289dd26102dab7bb89753e44f747a44364f6d8",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -10534,25 +10534,25 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T11:00:14+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:32:45+00:00"
         },
         {
             "name": "typo3/cms-tstemplate",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/tstemplate.git",
-                "reference": "a6fd50eee8f45de70e0d771f3430b13ca0567f3b"
+                "reference": "e0f7e87af0484eb5742bbfd4104c0013395845fa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/tstemplate/zipball/a6fd50eee8f45de70e0d771f3430b13ca0567f3b",
-                "reference": "a6fd50eee8f45de70e0d771f3430b13ca0567f3b",
+                "url": "https://api.github.com/repos/TYPO3-CMS/tstemplate/zipball/e0f7e87af0484eb5742bbfd4104c0013395845fa",
+                "reference": "e0f7e87af0484eb5742bbfd4104c0013395845fa",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -10602,25 +10602,25 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T11:00:27+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:33:00+00:00"
         },
         {
             "name": "typo3/cms-viewpage",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/viewpage.git",
-                "reference": "266ff06934ca4067c57b59e4b0695883db1c95bb"
+                "reference": "298d400e907ed2440cfc523c9465ab3e14c4ec0b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/viewpage/zipball/266ff06934ca4067c57b59e4b0695883db1c95bb",
-                "reference": "266ff06934ca4067c57b59e4b0695883db1c95bb",
+                "url": "https://api.github.com/repos/TYPO3-CMS/viewpage/zipball/298d400e907ed2440cfc523c9465ab3e14c4ec0b",
+                "reference": "298d400e907ed2440cfc523c9465ab3e14c4ec0b",
                 "shasum": ""
             },
             "require": {
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -10670,26 +10670,26 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T11:00:34+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:33:08+00:00"
         },
         {
             "name": "typo3/cms-webhooks",
-            "version": "v14.3.12",
+            "version": "v14.3.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3-CMS/webhooks.git",
-                "reference": "42f4143cbb1b31de7387375fe073d7fb13939d93"
+                "reference": "092eb1c54170acc013d96ffdf544405164cf98c7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3-CMS/webhooks/zipball/42f4143cbb1b31de7387375fe073d7fb13939d93",
-                "reference": "42f4143cbb1b31de7387375fe073d7fb13939d93",
+                "url": "https://api.github.com/repos/TYPO3-CMS/webhooks/zipball/092eb1c54170acc013d96ffdf544405164cf98c7",
+                "reference": "092eb1c54170acc013d96ffdf544405164cf98c7",
                 "shasum": ""
             },
             "require": {
                 "symfony/uid": "^7.4.8",
-                "typo3/cms-core": "14.3.12"
+                "typo3/cms-core": "14.3.14"
             },
             "conflict": {
                 "typo3/cms": "*"
@@ -10739,8 +10739,8 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-11-17T10:54:13+00:00",
-            "published-time": "2026-11-17T11:00:40+00:00"
+            "time": "2026-12-15T08:25:04+00:00",
+            "published-time": "2026-12-15T08:33:15+00:00"
         },
         {
             "name": "webmozart/assert",
