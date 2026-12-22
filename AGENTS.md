@@ -33,7 +33,7 @@ docs/images/       Screenshots for the README
 How the pieces fit:
 
 - `ThemeService::resolveUserTheme()` is the only mapping from `$BE_USER->uc['theme']` to a theme record. Custom themes are stored as `custom_<uid>`, anything else is a stock TYPO3 theme and the extension does nothing.
-- `ThemeCssInjectionMiddleware` (after authentication, before output compression) asks `CssGenerator` for a CSS block and adds it inline through `PageRenderer::addCssInlineBlock`.
+- `ThemeCssInjectionMiddleware` (after authentication) asks `CssGenerator` for a CSS block and adds it inline through `PageRenderer::addCssInlineBlock`.
 - `CssGenerator` validates colors via `Color::fromHex()`, overrides TYPO3 design tokens and derives dark mode and accent colors with `light-dark()` and relative `hsl(from ...)`. Change these derivation rules with care.
 - `theme-live.js` fetches fresh CSS from the `backend_themes_css` AJAX route to re-style the shell after a theme change without a full reload.
 
