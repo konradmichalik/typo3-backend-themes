@@ -51,6 +51,8 @@ return RectorConfig::configure()
         ExtEmConfRector::ADDITIONAL_VALUES_TO_BE_REMOVED => [],
     ])
     ->withSkip([
+        // Year-end donation notice that exits with 1 and fails every run.
+        Christmas2026::class,
         NameImportingPostRector::class => [
             'ext_localconf.php',
             'ext_tables.php',
@@ -60,7 +62,6 @@ return RectorConfig::configure()
             $rootPath.'/Tests',
         ],
         NullToStrictStringFuncCallArgRector::class,
-        Christmas2026::class,
     ])
     ->withTypeCoverageLevel(0)
     ->withDeadCodeLevel(0)
