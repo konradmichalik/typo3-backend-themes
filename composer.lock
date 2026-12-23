@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bc321a3cb53e9cd4fa4555e25c5e09c3",
+    "content-hash": "62cae8a74b8858e27892d6f97d83f21d",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -1156,16 +1156,16 @@
         },
         {
             "name": "konradmichalik/php-color",
-            "version": "0.3.0",
+            "version": "0.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/konradmichalik/php-color.git",
-                "reference": "f92e9abaff73a4f336fbf79b25690ad21820e41e"
+                "reference": "51d5fc09b871a767b45e8cb80f5e9ace66fa1048"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/konradmichalik/php-color/zipball/f92e9abaff73a4f336fbf79b25690ad21820e41e",
-                "reference": "f92e9abaff73a4f336fbf79b25690ad21820e41e",
+                "url": "https://api.github.com/repos/konradmichalik/php-color/zipball/51d5fc09b871a767b45e8cb80f5e9ace66fa1048",
+                "reference": "51d5fc09b871a767b45e8cb80f5e9ace66fa1048",
                 "shasum": ""
             },
             "require": {
@@ -1210,10 +1210,10 @@
             ],
             "support": {
                 "issues": "https://github.com/konradmichalik/php-color/issues",
-                "source": "https://github.com/konradmichalik/php-color/tree/0.3.0"
+                "source": "https://github.com/konradmichalik/php-color/tree/0.4.0"
             },
-            "time": "2026-12-22T12:13:52+00:00",
-            "published-time": "2026-12-22T12:18:26+00:00"
+            "time": "2026-12-23T13:01:42+00:00",
+            "published-time": "2026-12-23T13:08:22+00:00"
         },
         {
             "name": "lolli42/finediff",
