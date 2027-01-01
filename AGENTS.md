@@ -85,7 +85,7 @@ ddev cgl analyze           # missing and unused Composer dependencies
 - The ttt rule `ttt.directGlobalState` flags direct changes of `$GLOBALS` in tests, set global state through ttt attributes
 - Exception codes lie between `1000000000` and `2147483647` and are unique. Read the time from the injected `Context`, not from `time()`
 - Services are `final readonly` with constructor injection. `Configuration/Services.yaml` autowires `Classes/`, only services used by FormEngine or DataHandler hooks are `public`.
-- Strict types and PHP 8.2 syntax throughout.
+- Strict types and PHP 8.3 syntax throughout.
 - CI runs the CGL workflow through a reusable workflow.
 - `rector/rector` and `phpstan/phpstan` move together in `Tests/CGL/composer.json`, because Rector releases require a matching PHPStan version (see the template's CONVENTIONS.md)
 

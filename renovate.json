@@ -8,6 +8,6 @@
 		"Tests/Acceptance/Fixtures/packages/sitepackage/composer.json"
 	],
 	"constraints": {
-		"php": ">=8.2"
+		"php": ">=8.3"
 	}
 }
