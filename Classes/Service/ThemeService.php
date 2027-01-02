@@ -23,7 +23,7 @@ use TYPO3\CMS\Core\Database\{Connection, ConnectionPool};
  */
 final readonly class ThemeService
 {
-    private const TABLE_NAME = 'tx_typo3backendthemes_theme';
+    private const string TABLE_NAME = 'tx_typo3backendthemes_theme';
 
     public function __construct(private ConnectionPool $connectionPool) {}
 
