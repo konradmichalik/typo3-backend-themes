@@ -11,7 +11,7 @@ description: Configure and select custom backend color themes with primary/secon
 extension_key: typo3_backend_themes
 functional_tests: false
 icon_file: Extension.png
-php_min: '8.2'
+php_min: '8.3'
 php_namespace: KonradMichalik\Typo3BackendThemes
 repository_name: typo3-backend-themes
 ter_publish: true
